@@ -1,4 +1,5 @@
 ---
+name: wrapup
 description: End-of-session ritual — summarize work, update docs, draft commit message
 allowed-tools: Bash, Read, Write, Edit, Glob
 ---

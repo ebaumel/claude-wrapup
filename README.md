@@ -17,12 +17,12 @@
 
 ```bash
 # Generic version — works in any project
-mkdir -p ~/.claude/commands
-cp wrapup.md ~/.claude/commands/wrapup.md
+mkdir -p ~/.claude/skills/wrapup
+cp SKILL.md ~/.claude/skills/wrapup/SKILL.md
 
 # Project-specific version — committed to the repo
-mkdir -p .claude/commands
-cp wrapup.md .claude/commands/wrapup.md
+mkdir -p .claude/skills/wrapup
+cp SKILL.md .claude/skills/wrapup/SKILL.md
 ```
 
 Invoke from any Claude Code session:
@@ -137,12 +137,12 @@ Next step is [Z]."
 
 | Version | Location | When to use |
 |---|---|---|
-| **Generic** | `~/.claude/commands/wrapup.md` | Any project, works everywhere |
-| **Project-specific** | `.claude/commands/wrapup.md` | Committed to the repo; customized per project |
+| **Generic** | `~/.claude/skills/wrapup/SKILL.md` | Any project, works everywhere |
+| **Project-specific** | `.claude/skills/wrapup/SKILL.md` | Committed to the repo; customized per project |
 
 The project-specific version adds project-specific context so Claude Code has full awareness when running the ritual.
 
-To adapt for a new project, copy `wrapup.md` to `.claude/commands/wrapup.md` in your repo and add a
+To adapt for a new project, copy `SKILL.md` to `.claude/skills/wrapup/SKILL.md` in your repo and add a
 **Project Context** block directly below the frontmatter — include your stack, key file locations, and
 any conventions Claude should know. The skill reads `CLAUDE.md` and `DECISIONS.md` automatically; the
 Project Context block gives it that awareness before those files exist.
